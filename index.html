@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AA Aurreratua · Materiales</title>
+<style>
+  :root{
+    --ink:#111111; --muted:#6e7573; --green:#5fd790; --pale:#e8f8ee;
+    --line:#dfe7e2; --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:900px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:40px}
+  .mark{width:44px;height:50px;background:var(--ink);
+        -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Ctext x='0' y='26' font-family='Arial' font-size='26' font-weight='bold' fill='black'%3EEHU%3C/text%3E%3C/svg%3E") no-repeat center/contain;
+        mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Ctext x='0' y='26' font-family='Arial' font-size='26' font-weight='bold' fill='black'%3EEHU%3C/text%3E%3C/svg%3E") no-repeat center/contain}
+  .eyebrow{background:var(--green);color:var(--ink);font-size:11px;font-weight:700;
+           letter-spacing:.14em;text-transform:uppercase;padding:5px 14px;border-radius:999px}
+  h1{font-size:40px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+  p.lead{color:var(--muted);max-width:60ch;margin:0 0 40px}
+  ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  li a{display:flex;align-items:center;justify-content:space-between;gap:20px;
+       padding:20px 22px;border:1px solid var(--line);border-radius:10px;
+       color:inherit;text-decoration:none;transition:.15s}
+  li a:hover{border-color:var(--green);background:var(--pale)}
+  .name{font-weight:600}
+  .meta{color:var(--muted);font-size:12.5px;white-space:nowrap}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:12px}
+  @media (max-width:560px){h1{font-size:30px}li a{flex-direction:column;align-items:flex-start;gap:6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true"></span>
+    <span class="eyebrow">UPV/EHU · AA Aurreratua</span>
+  </header>
+
+  <h1>Materiales del curso</h1>
+  <p class="lead">Documentos de trabajo: artículo comentado sobre el inyector LINAC, presentación derivada y material de revisión bibliográfica.</p>
+
+  <ul>
+    <li><a href="Injector_Linac_Heavy_Ion_Therapy_EHU.pptx">
+      <span class="name">Presentación: compact injector linac for heavy-ion therapy (PPTX)</span>
+      <span class="meta">2,4 MB</span></a></li>
+    <li><a href="An_Injector_Linac_Design_for_Heavy_Ion_Medical_Therapy.pdf">
+      <span class="name">An injector linac design for heavy ion medical therapy (PDF)</span>
+      <span class="meta">3,9 MB</span></a></li>
+    <li><a href="Reconstruction_of_Narrowband_Signals_Using_Multi_Frequency_Undersampling_Techniques___Rev_1.pdf">
+      <span class="name">Reconstruction of narrowband signals using multi-frequency undersampling (PDF)</span>
+      <span class="meta">2,3 MB</span></a></li>
+    <li><a href="berria_albisteak.docx">
+      <span class="name">Berria: albisteak (DOCX)</span>
+      <span class="meta">1,2 MB</span></a></li>
+  </ul>
+
+  <footer>Servido con GitHub Pages · UPV/EHU</footer>
+</div>
+</body>
+</html>
